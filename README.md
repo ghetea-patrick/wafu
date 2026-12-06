@@ -8,16 +8,16 @@ Wafu is a small Python DSL for building wavefunctions as coefficient–eigenvalu
 > **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
 >
 > ```bash
-> pip install yapping-murf
+> pip install yapping-wafu
 > ```
 >
 > Then import it in Python using the module name, minus the `yapping-` prefix:
 >
 > ```python
-> import murf
+> import wafu
 > ```
 >
-> Remember: `yapping-murf` is the package name; `murf` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
+> Remember: `yapping-wafu` is the package name; `wafu` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
 >
 > Happy hacking!
 
