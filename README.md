@@ -2,6 +2,23 @@
 
 **Terms for wavefunctions. Hats for operators. Functions for the values you want to fill in later.**
 
+> [!IMPORTANT]
+> **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
+>
+> ```bash
+> pip install yapping-murf
+> ```
+>
+> Then import it in Python using the module name, minus the `yapping-` prefix:
+>
+> ```python
+> import murf
+> ```
+>
+> Remember: `yapping-murf` is the package name; `murf` is the import name. Two names, one project. Don't overthink it. Python already does enough of that.
+>
+> Happy hacking!
+
 Wafu is a small Python DSL for building wavefunctions as coefficient–eigenvalue terms, evaluating overlaps, composing tensor products, and expressing operator matrix elements. The notation keeps the mathematical structure visible without asking you to build a separate expression language just to describe a calculation.
 
 [What it does](#what-it-does) · [Get started](#get-started) · [A quick example](#a-quick-example) · [How it fits together](#how-it-fits-together) · [Evaluate a wavefunction](#evaluate-a-wavefunction) · [Work with operators](#work-with-operators) · [Reference](#reference) · [Canonical style](#canonical-style) · [Implementation targets](#implementation-targets) · [Examples](#examples) · [Good to know](#good-to-know) · [Design notes](#design-notes)
