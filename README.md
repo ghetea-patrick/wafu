@@ -4,6 +4,9 @@
 
 Wafu is a small Python DSL for building wavefunctions as coefficient–eigenvalue terms, evaluating overlaps, composing tensor products, and expressing operator matrix elements. The notation keeps the mathematical structure visible without asking you to build a separate expression language just to describe a calculation.
 
+> [!TIP]
+> Want to keep up with the latest changes, release notes, news, or updates across my projects? Visit **[wowland.org](https://wowland.org)**, where I list all my projects and keep you up to date with what I'm working on.
+
 > [!IMPORTANT]
 > **Now on PyPI!** You no longer need to clone the repository, sacrifice a weekend, and manually summon the source code. Just install it:
 >
